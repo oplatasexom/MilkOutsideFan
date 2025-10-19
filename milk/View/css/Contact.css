@@ -1,0 +1,446 @@
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 0;
+        font-family: PIXY;
+        font-family: PIXY;
+        background-image: url('https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/items/1604000/d7832e68bf10d18e5e99cbbcd3051a4bc3764b86.jpg');
+    }
+
+    .container {
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    @font-face {
+        font-family: PIXY;
+        src: url(PIXY.ttf);
+    }
+
+    p {
+        line-height: 100%;
+        font-family: PIXY;
+    }
+
+    a {
+        font-family: PIXY;
+        text-decoration: none;
+    }
+
+    h4 {
+        font-family: PIXY;
+    }
+
+    img {
+        border-radius: 5px 5px 0 0;
+    }
+
+    .header {
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+     }
+
+     .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+     }
+
+     .header-logo {
+        font-size: 45px;
+        font-weight: 700;
+        color: #ac3231;;
+        font-family: PIXY;
+        margin-left: -1.5em;
+        text-decoration: none;
+     }
+
+
+    .nav {
+        font-size: 24px;
+        text-transform: uppercase;
+        margin-top: 1em;
+        margin-right: -5em;
+    }
+
+    .nav-links {
+        font-family: PIXY;
+        display: inline-block;
+        vertical-align: top;
+        margin: 0 18px;
+        position: relative;
+
+        color: #ead9bb;
+        text-decoration: none;
+
+        transition: color .2s linear;
+    }
+
+    .nav-links.nav-active {
+        display: block;
+       }
+
+    .nav-links:after {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 3px;
+
+        background-color: #ead9bb;
+        opacity: 0;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 1;
+
+        transition: all .2s linear;
+
+    }
+
+    .nav-links:hover {
+        color: #b43231;
+    }
+
+    .nav-links:hover:after,
+    .nav-links.active:after {
+        opacity: 1;
+    }
+
+    .nav-links.active {
+        color: #b43231;
+    }
+
+    .burger {
+        width: 30px;
+        padding: 10px 0;
+        display: none;
+  
+        font-size: 0;
+        color: transparent;
+  
+        border: 0;
+        background: none;
+        cursor: pointer;
+  
+        position: absolute;
+        top: 17px;
+        right: 17px;
+        z-index: 1;
+       }
+  
+       .burger:focus {
+        outline: 0;
+       }
+  
+       .burger-item {
+        display: block;
+        width: 100%;
+        height: 3px;
+  
+        background-color: #f8e6c6;
+  
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        right: 0;
+        bottom: 0;
+        margin: auto;
+  
+        transition: all .2s linear;
+       }
+  
+       .burger.burger-active .burger-item {
+        background: none;
+       }
+  
+       .burger.burger-active .burger-item::before {
+        transform-origin: left top;
+        transform: rotate(45deg) translateX(-2px);
+       }
+  
+       .burger.burger-active .burger-item::after {
+        transform-origin: left bottom;
+        transform: rotate(-45deg) translateX(-3px);
+       }
+  
+       .burger-item::before,
+       .burger-item::after {
+        content: "";
+        width: 100%;
+        height: 3px;
+  
+        background-color: #f8e6c6;
+  
+        position: absolute;
+        left: 0;
+        z-index: 1;
+  
+        transition: transform .2s linear;
+       }
+  
+       .burger-item::before {
+        top: -8px;
+       }
+  
+       .burger-item::after {
+        bottom: -8px;
+       }
+
+
+      .card-item {
+        position: relative;
+        background-color: #000 !important; 
+        width: 350px;
+        height: 500px;
+        border: 2px solid #f6e8cc !important;
+        border-radius: 10px;
+        padding: 20px;
+      }
+
+      .card-title {
+        color: #b43231 !important;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 30px;
+        font-weight: 700;
+        padding: 20px;
+        font-family: PIXY;
+      }
+
+      .card-img {
+        width: 300px !important;
+        padding: 15px;
+        margin-bottom: 30px;
+      }
+
+      #discord {
+        margin-top: 35px;
+        margin-bottom: 45px;
+      }
+
+      #steam {
+        margin-bottom: 33px;
+      }
+
+      .line:after {
+        content: "";
+        display: block;
+        width: 150px;
+        height: 3px;
+        margin: 15px auto;
+
+        background-color: #f6e8cc;
+     }
+
+     .cards {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 40px;
+     }  
+
+     .card {
+        margin-right: 30px;
+        background: #f6e8cc !important; 
+        
+     }
+
+     .card-item {
+        transition: transform .2s ease-in-out;
+     }
+
+     .card:hover .card-item {
+        opacity: 1;
+       }
+  
+       .card:hover .card-img {
+        opacity: 1;
+       }
+  
+       .card:hover .line {
+        opacity: 1;
+       }
+
+       .card:hover .card-title {
+        opacity: 1;
+       }
+
+       .card:hover .card-item {
+        transform: translate3d(-10px, -10px,
+        0);
+       }
+  
+       .card:hover .card-img img {
+        opacity: .1;
+       }
+  
+       .card-img img {
+        display: block;
+        transition: opacity .2s linear;
+       }
+
+       a {
+        text-decoration: none !important;
+       }
+
+
+      @media (max-width: 1066px) {
+
+        .cards {
+            display: block;
+        }
+
+        .card {
+            margin-top: 100px;
+        }
+
+        .nav {
+            display: none;
+            width: 100%;
+            font-size: 35px;
+            text-align: right;
+            margin-top: 0px;
+            margin-left: 0px;
+   
+            position: absolute;
+            top: 100%;
+            left: 0;
+   
+            background-color: #000;
+         }
+
+         .nav-links {
+            display: block;
+            display: none;
+            margin: 0px;
+            padding: 8px 20px;
+         }
+
+         .burger {
+            display: block;
+         }
+
+        .header-logo {
+            margin-left: -0.5em;
+        }
+
+        .header-inner {
+            margin-top: 3px;
+        }
+      }
+
+
+      @media (max-width: 660px) {
+
+        .cards {
+            display: block;
+        }
+
+        .card {
+            margin-top: 60px;
+            margin-bottom: 50px;
+        }
+
+        .card-item {
+            width: 330px;
+            height: 460px;
+        }
+
+        .nav {
+            display: none;
+            width: 100%;
+            font-size: 30px;
+            text-align: right;
+            margin-top: 0px;
+            margin-left: 0px;
+   
+            position: absolute;
+            top: 100%;
+            left: 0;
+   
+            background-color: #000;
+         }
+
+         .nav-links {
+            display: block;
+            display: none;
+            margin: 0px;
+            padding: 8px 20px;
+         }
+
+         .burger {
+            display: block;
+         }
+
+        .header-logo {
+            margin-left: -0.5em;
+        }
+
+        .header-inner {
+            margin-top: 3px;
+        }
+      }
+
+      @media (max-width: 590px) {
+
+
+        .cards {
+            display: block;
+        }
+
+        .card {
+            margin-top: 60px;
+            margin-bottom: 50px;
+        }
+
+        .card-item {
+            width: 330px;
+            height: 460px;
+        }
+
+        .nav {
+            display: none;
+            width: 100%;
+            font-size: 21px;
+            margin-top: 0px;
+            margin-left: 14px;
+   
+            position: absolute;
+            top: 100%;
+            left: 0;
+   
+            background-color: #000;
+         }
+
+         .nav-links {
+            display: block;
+            display: none;
+            margin: 0px;
+            padding: 8px 20px;
+         }
+   
+         .burger {
+            display: block;
+         }
+
+        .header-logo {
+            margin-left: 0.1em;
+            font-size: 35px;
+        }
+
+        .header-inner {
+            margin-top: 3px;
+        }
+      }

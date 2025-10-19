@@ -1,0 +1,440 @@
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        font-family: PIXY;
+        background-image: url('https://cdn.akamai.steamstatic.com/steamcommunity/public/images/items/1604000/556997f564f7f5b6f93109bf184d01d54bf03e2c.jpg');
+    }
+
+    .container {
+        width: 100%;
+        max-width: 1200px;
+     }
+
+    @font-face {
+        font-family: PIXY;
+        src: url(PIXY.ttf);
+     }
+
+    p {
+        line-height: 100%;
+        font-family: PIXY;
+    }
+
+    a {
+        font-family: PIXY;
+        text-decoration: none;
+    }
+
+    h4 {
+        font-family: PIXY;
+    }
+
+    .links {
+        color: #0d0e13;
+        background-color: #54243c;
+    }
+
+
+    /* text */
+
+    .text {
+        margin-bottom: 80px;
+
+        text-align: center;
+        color: #54243c;
+    }
+
+
+    /* about */
+
+    .about {
+        margin-top: 100px;
+    }
+
+    .room {
+        margin: 10px 0px 15px 0px;
+        text-align: center;
+        width: 444px;
+    }
+
+    img {
+        margin: 10px 0px 15px 0px;
+    }
+
+
+    /* header */
+
+    .header {
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+     }
+
+     .header.fixed {
+        display: block;
+        padding: 100px, 0;
+  
+        background-color: #000;
+        box-shadow: 
+           0 3px 10px rgba(0, 0, 0, 0.2);
+           position: fixed;
+           top: 0;
+           left: 0;
+           right: 0;
+  
+           transform: translate3d(0, 0, 0);
+       }
+  
+       .header.active {
+        background-color: #000;
+       }
+
+     .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: -5px;
+     }
+
+     .header-logo {
+        font-size: 45px;
+        font-weight: 700;
+        color: #ac3231;;
+        font-family: PIXY;
+        margin-left: -1.5em;
+        text-decoration: none;
+     }
+
+
+
+     /* nav */
+
+     .nav {
+        font-size: 24px;
+        text-transform: uppercase;
+        margin-top: 1em;
+        margin-right: -5em;
+     }
+
+     .nav-links {
+        font-family: PIXY;
+        display: inline-block;
+        vertical-align: top;
+        margin: 0 18px;
+        position: relative;
+
+        color: #ead9bb;
+        text-decoration: none;
+
+        transition: color .2s linear;
+     }
+
+     .nav-links.nav-active {
+        display: block;
+       }
+
+     .nav-links:after {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 3px;
+
+        background-color: #ead9bb;
+        opacity: 0;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 1;
+
+        transition: opacity .2s linear;
+
+     }
+
+     .nav-links:hover {
+        color: #b43231;
+     }
+
+     .nav-links:hover:after {
+        opacity: 1;
+     }
+
+     .nav-links:hover:after,
+     .nav-links.active:after {
+        opacity: 1;
+     }
+
+     .nav-links.active {
+        color: #b43231;
+     }
+
+
+     /* burger */
+
+     .burger {
+        width: 30px;
+        padding: 10px 0;
+        display: none;
+  
+        font-size: 0;
+        color: transparent;
+  
+        border: 0;
+        background: none;
+        cursor: pointer;
+  
+        position: absolute;
+        top: 17px;
+        right: 17px;
+        z-index: 1;
+       }
+  
+       .burger:focus {
+        outline: 0;
+       }
+  
+       .burger-item {
+        display: block;
+        width: 100%;
+        height: 3px;
+  
+        background-color: #f8e6c6;
+  
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        right: 0;
+        bottom: 0;
+        margin: auto;
+  
+        transition: background .2s linear;
+       }
+  
+       .burger.burger-active .burger-item {
+        background: none;
+       }
+  
+       .burger.burger-active .burger-item::before {
+        transform-origin: left top;
+        transform: rotate(45deg) translateX(-2px);
+       }
+  
+       .burger.burger-active .burger-item::after {
+        transform-origin: left bottom;
+        transform: rotate(-45deg) translateX(-3px);
+       }
+  
+       .burger-item::before,
+       .burger-item::after {
+        content: "";
+        width: 100%;
+        height: 3px;
+  
+        background-color: #f8e6c6;
+  
+        position: absolute;
+        left: 0;
+        z-index: 1;
+  
+        transition: transform .2s linear;
+       }
+  
+       .burger-item::before {
+        top: -8px;
+       }
+  
+       .burger-item::after {
+        bottom: -8px;
+       }
+
+     .img1 {
+        transition: transform .4s;
+    }
+
+    .img1:hover {
+        transform: scale(1.1);
+       }
+
+    .img2 {
+        width: 348px;
+
+        transition: transform .4s;
+       }
+
+    .img2:hover {
+        transform: scale(1.1);
+       }
+
+    .img3 {
+        text-decoration: none;
+        transition: transform .4s;
+    }
+
+    .img3:hover {
+        transform: scale(1.1);
+       }
+
+    .img4 {
+        text-decoration: none;
+        transition: transform .4s;
+    }
+
+    .img4:hover {
+        transform: scale(1.1);
+       }
+
+
+       @media (max-width: 1800px) {
+        body {
+            background-image: url(https://www.solidbackgrounds.com/images/1920x1080/1920x1080-black-solid-color-background.jpg);
+        }
+      }
+
+      @media (max-width: 1066px) {
+        body {
+            background-image: url(https://www.solidbackgrounds.com/images/1920x1080/1920x1080-black-solid-color-background.jpg);
+        }
+
+        .text {
+            margin-left: -52px;
+            font-size: 10.5px;
+        }
+
+        .nav {
+            display: none;
+            width: 100%;
+            font-size: 35px;
+            text-align: right;
+            margin-top: 0px;
+            margin-left: 0px;
+   
+            position: absolute;
+            top: 100%;
+            left: 0;
+   
+            background-color: #000;
+         }
+
+         .nav-links {
+            display: block;
+            display: none;
+            margin: 0px;
+            padding: 8px 20px;
+         }
+
+         .burger {
+            display: block;
+         }
+
+        .header-logo {
+            margin-left: -0.5em;
+        }
+
+        .header-inner {
+            margin-top: 3px;
+        }
+      }
+
+
+      @media (max-width: 660px) {
+        body {
+            background-image: url(https://www.solidbackgrounds.com/images/1920x1080/1920x1080-black-solid-color-background.jpg);
+        }
+
+        .text {
+            margin-left: -52px;
+            font-size: 10.5px;
+        }
+
+        .nav {
+            display: none;
+            width: 100%;
+            font-size: 30px;
+            text-align: right;
+            margin-top: 0px;
+            margin-left: 0px;
+   
+            position: absolute;
+            top: 100%;
+            left: 0;
+   
+            background-color: #000;
+         }
+
+         .nav-links {
+            display: block;
+            display: none;
+            margin: 0px;
+            padding: 8px 20px;
+         }
+
+         .burger {
+            display: block;
+         }
+
+        .header-logo {
+            margin-left: -0.5em;
+        }
+
+        .header-inner {
+            margin-top: 3px;
+        }
+      }
+
+      @media (max-width: 590px) {
+        body {
+            background-image: url(https://www.solidbackgrounds.com/images/1920x1080/1920x1080-black-solid-color-background.jpg);
+        }
+
+
+        .text {
+            margin-left: 0px;
+            font-size: 10.5px;
+        }
+
+        .nav {
+            display: none;
+            width: 100%;
+            font-size: 21px;
+            margin-top: 0px;
+            margin-left: 14px;
+   
+            position: absolute;
+            top: 100%;
+            left: 0;
+   
+            background-color: #000;
+         }
+
+         .nav-links {
+            display: block;
+            display: none;
+            margin: 0px;
+            padding: 8px 20px;
+         }
+   
+         .burger {
+            display: block;
+         }
+
+        .header-logo {
+            margin-left: 0.1em;
+            font-size: 35px;
+        }
+
+        .header-inner {
+            margin-top: 3px;
+        }
+
+        .room {
+            width: 355px;
+        }
+
+
+      }
